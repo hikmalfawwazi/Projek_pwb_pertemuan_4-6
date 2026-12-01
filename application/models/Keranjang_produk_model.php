@@ -57,4 +57,11 @@ class Keranjang_produk_model extends CI_Model
         $this->db->delete($this->_table, array('id_keranjang_produk' => $id));
         return ($this->db->affected_rows() != 1) ? false : true;
     }
+
+    // Hapus semua produk di dalam satu keranjang (dipakai setelah checkout)
+    public function hapus_by_keranjang($keranjang_id)
+    {
+        $this->db->delete($this->_table, array('keranjang_id' => $keranjang_id));
+        return $this->db->affected_rows() > 0;
+    }
 }

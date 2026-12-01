@@ -29,7 +29,7 @@
       <div class="collapse navbar-collapse" id="navbarsExample07">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" aria-current="page" href="<?= base_url() ?>">Home</a>
           </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Kategori</a>
@@ -47,6 +47,7 @@
         <?php if ($this->session->has_userdata('pelanggan_login')) : ?>
           <div class="text-end">
             <a href="<?= base_url('profil') ?>" class="btn btn-outline-light me-2">Profil</a>
+            <a href="<?= base_url('pesanan') ?>" class="btn btn-outline-light me-2">Pesanan</a>
             <a href="<?= base_url('keranjang') ?>" class="btn btn-outline-light me-2">Keranjang</a>
             <a href="<?= base_url('logout') ?>" class="btn btn-danger">Logout</a>
           </div>
